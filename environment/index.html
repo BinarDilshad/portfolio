@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breathe | Pollution Awareness</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="../index.html">Home</a><a href="index.html">Environment</a><a href="../turkiye/index.html">My Road to Türkiye</a></nav>
+<header><h1>Breathe: what pollution costs us</h1><p>Pollution is not far away. It is in the air we breathe, the water we drink and the soil that grows our food.</p></header>
+<main>
+<section class="film"><h2>Watch the film</h2>
+<video controls playsinline preload="metadata" poster="poster.jpg" src="breathe.mp4"></video></section>
+<section><h2>Three kinds of harm</h2><div class="grid">
+<div class="card"><h3>Air</h3><p>Smoke from vehicles, generators and burning waste harms the lungs and heart. The World Health Organization links air pollution to about 7 million early deaths a year.</p><a href="https://www.who.int/health-topics/air-pollution">Source: WHO</a></div>
+<div class="card"><h3>Water</h3><p>Sewage, chemicals and plastic make rivers unsafe for people and deadly for wildlife. UNEP estimates that 19 to 23 million tonnes of plastic waste leak into water ecosystems each year.</p><a href="https://www.unep.org/plastic-pollution">Source: UNEP</a></div>
+<div class="card"><h3>Soil</h3><p>Buried or dumped waste and too much pesticide damage the land, and harmful substances can move into food.</p></div>
+</div></section>
+<section><h2>Your plastic bags in one year</h2>
+<div class="card">
+<label>Bags you take each week: <input type="number" id="bags" min="0" value="10"></label>
+<p class="big" id="out" aria-live="polite"></p>
+<p class="note">Simple estimate: weekly bags × 52.</p>
+</div></section>
+<section><h2>What we can do</h2><ol>
+<li>Carry a reusable bag and bottle.</li><li>Never burn household waste.</li><li>Walk or share rides when possible.</li><li>Plant and care for a tree.</li><li>Talk about it at school and at home.</li></ol></section>
+<section><h2>An AI idea for the future</h2><p>I would like to learn how a camera and a trained model could recognise types of waste and help sort them for recycling. This is an idea I want to study, not a system I have built yet.</p></section>
+</main>
+<footer>Binar Dilshad</footer>
+<script>
+const bags=document.getElementById('bags'),out=document.getElementById('out');
+function update(){const n=Math.max(0,Number(bags.value)||0);out.textContent=`${(n*52).toLocaleString('en')} bags a year. A reusable bag can cut most of them.`}
+bags.addEventListener('input',update);update();
+</script>
+</body>
+</html>

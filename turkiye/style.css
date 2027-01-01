@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.8 Manrope,system-ui,sans-serif;background:#f6f1e7;color:#12233f}
+nav{display:flex;flex-wrap:wrap;gap:1.8rem;padding:1.4rem 6vw;background:#12356b;font-size:.85rem}
+nav a{color:#f6f1e7;text-decoration:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300}
+header{padding:6rem 6vw 5rem;background:#12356b;color:#f6f1e7;border-bottom:18px solid #b23a2f}
+h1{font-size:clamp(2.5rem,6vw,5.2rem);line-height:1.08;max-width:16ch}
+header p{max-width:44ch;margin-top:2rem;color:#b9cbe8}
+main{max-width:900px;margin:auto;padding:0 6vw}
+section{padding:4.5rem 0;border-bottom:1px solid #d5cab5}
+h2{font-size:2.4rem;margin-bottom:2rem;color:#12356b}
+.grid .card{display:grid;grid-template-columns:12rem 1fr;gap:1.5rem;padding:1.6rem 0;border-top:1px solid #d5cab5}
+h3{font-size:1.5rem;color:#b23a2f}
+section>p{margin-bottom:1.5rem}
+#list,section>.card:not(.grid .card){background:#fff;padding:2rem;border-top:4px solid #1c8c8a}
+.big{font:300 2.6rem Fraunces,Georgia,serif;color:#12356b}
+button{font:inherit;font-size:.9rem;background:#12356b;color:#fff;border:0;padding:.65rem 1.4rem;margin-top:1rem;cursor:pointer}
+ul{list-style:none}ul li{padding:.9rem 0;border-top:1px solid #d5cab5}
+label{display:block;padding:.6rem 0;border-bottom:1px solid #eee3d0}
+input{accent-color:#b23a2f;margin-right:.7rem}
+a{color:#b23a2f}.note{font-size:.88rem;padding:2rem 0}
+footer{padding:3rem 6vw;background:#12356b;color:#f6f1e7}
+@media(max-width:600px){.grid .card{grid-template-columns:1fr;gap:.3rem}}

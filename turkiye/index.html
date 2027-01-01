@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Road to Türkiye</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="../index.html">Home</a><a href="../environment/index.html">Environment</a><a href="index.html">My Road to Türkiye</a></nav>
+<header><h1>From Kurdistan to Türkiye: the road I want to take</h1><p>This is my plan and my hope: to study Artificial Intelligence Engineering, learn Turkish and bring useful knowledge home.</p></header>
+<main>
+<section><h2>Why Türkiye</h2><p>Türkiye is our neighbour, close in geography and familiar in many parts of daily life. Studying there would let me learn a new language, meet students from many countries and grow while staying connected to home.</p></section>
+<section><h2>The journey I am planning</h2><div class="grid">
+<div class="card"><h3>1. Apply</h3><p>Submit my Türkiye Scholarships application online, with grades, letters and my letter of intent.</p></div>
+<div class="card"><h3>2. Interview</h3><p>If shortlisted, explain my goals honestly and show what I have been learning.</p></div>
+<div class="card"><h3>3. Prepare</h3><p>If selected, arrange my passport, student visa and documents, and talk with my family about the move.</p></div>
+<div class="card"><h3>4. Travel</h3><p>Travel from Kurdistan to my host city, register and apply for a residence permit.</p></div>
+<div class="card"><h3>5. Study</h3><p>Build a strong base in mathematics, programming and machine learning, and join student projects.</p></div>
+<div class="card"><h3>6. Give back</h3><p>Use AI for problems I care about at home, such as Kurdish language tools and a cleaner environment.</p></div>
+</div></section>
+<section><h2>Learning Turkish</h2>
+<p>I plan to start now with 20 minutes a day and reach basic A1 phrases before travelling. Scholarship students may take a one-year Turkish course before their degree.</p>
+<div class="card"><p class="big" id="word">Merhaba</p><p id="meaning" class="note">Tap to see the meaning</p><button id="show">Show meaning</button> <button id="next">Next word</button></div></section>
+<section><h2>Study plan</h2><ul>
+<li><b>Before applying:</b> Grade 12 grades first, then Python basics and Turkish greetings.</li>
+<li><b>Year of preparation:</b> Turkish language, mathematics review.</li>
+<li><b>Early degree:</b> programming, linear algebra, calculus, statistics.</li>
+<li><b>Later degree:</b> machine learning, an internship and a graduation project.</li></ul></section>
+<section><h2>My readiness checklist</h2><div class="card" id="list">
+<label><input type="checkbox"> Passport or ID</label><label><input type="checkbox"> Recent photo</label><label><input type="checkbox"> School transcripts</label><label><input type="checkbox"> Recommendation letter</label><label><input type="checkbox"> CV</label><label><input type="checkbox"> Letter of intent</label>
+<p class="big" id="progress"></p></div></section>
+<p class="note">Dates and rules change each year. Check the official site: <a href="https://www.turkiyeburslari.gov.tr">turkiyeburslari.gov.tr</a></p>
+</main>
+<footer>Binar Dilshad</footer>
+<script>
+const words=[['Merhaba','Hello'],['Teşekkür ederim','Thank you'],['Günaydın','Good morning'],['Nasılsınız?','How are you?'],['Öğrenciyim','I am a student'],['Yapay zekâ','Artificial intelligence'],['Üniversite nerede?','Where is the university?']];
+let i=0;const $=id=>document.getElementById(id);
+$('show').onclick=()=>$('meaning').textContent=words[i][1];
+$('next').onclick=()=>{i=(i+1)%words.length;$('word').textContent=words[i][0];$('meaning').textContent='Tap to see the meaning'};
+const boxes=[...document.querySelectorAll('#list input')];
+function count(){$('progress').textContent=`${boxes.filter(b=>b.checked).length} of ${boxes.length} ready`}
+boxes.forEach(b=>b.onchange=count);count();
+</script>
+</body>
+</html>

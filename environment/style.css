@@ -1,0 +1,23 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:17px/1.8 Manrope,system-ui,sans-serif;background:#f1efe4;color:#17301f}
+nav{display:flex;flex-wrap:wrap;gap:1.8rem;padding:1.4rem 6vw;background:#17301f;font-size:.85rem}
+nav a{color:#f1efe4;text-decoration:none}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300}
+header{background:#17301f;color:#f1efe4;padding:5rem 6vw 6rem}
+h1{font-size:clamp(2.8rem,8vw,7rem);line-height:1;letter-spacing:-.025em;max-width:12ch}
+header p{max-width:44ch;margin-top:2rem;color:#b9cbb9}
+main{padding:0 6vw}
+section{padding:5rem 0;border-bottom:1px solid #c5cdb8}
+h2{font-size:clamp(1.8rem,3.5vw,2.8rem);margin-bottom:2rem;line-height:1.2}
+video{display:block;width:100%;max-width:1000px;border-radius:4px;background:#000}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:3rem}
+.grid .card{border-top:2px solid #17301f;padding-top:1.2rem}
+h3{font-size:2.2rem;margin-bottom:.5rem}
+a{color:#2f6b45}
+input{font:300 2rem Fraunces,Georgia,serif;width:7rem;background:none;border:0;border-bottom:2px solid #17301f;color:inherit}
+.big{font:italic 300 clamp(1.6rem,3vw,2.4rem)/1.4 Fraunces,Georgia,serif;margin:1.5rem 0 .5rem;max-width:26ch}
+.note{font-size:.85rem;opacity:.7}
+ol{list-style:decimal-leading-zero inside}
+ol li{font:300 1.5rem Fraunces,Georgia,serif;padding:1rem 0;border-top:1px solid #c5cdb8}
+section>p{max-width:60ch}
+footer{padding:3rem 6vw;background:#17301f;color:#f1efe4}
